@@ -1,16 +1,81 @@
-## Hi there 👋
+# Hi there, I'm Garvit 👋
 
-<!--
-**Garviittt/Garviittt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💫 About Me
 
-Here are some ideas to get you started:
+I'm a Class 12 PCM student from India with a strong interest in **Computer Science**, **Artificial Intelligence**, and **Machine Learning**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy solving real-world problems through technology and continuously work on projects that strengthen my programming, data science, and software development skills. My goal is to pursue a Bachelor's degree in **Computer Science Engineering** at a leading international university and build a career in AI-driven technologies.
+
+---
+
+## 🎯 Current Goals
+
+- 📚 Prepare for undergraduate studies in Computer Science
+- 💻 Build impactful software and AI projects
+- 🤖 Learn Machine Learning and Deep Learning
+- 🌐 Strengthen my programming and problem-solving skills
+- 🚀 Contribute to open-source projects
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+- Python
+
+**Libraries & Frameworks**
+- Pandas
+- NumPy
+- Scikit-learn
+
+**Tools**
+- Git
+- GitHub
+- VS Code
+- Google Colab
+
+---
+
+## 📌 Featured Project
+
+### 🌱 Hydroponics Plant Growth Prediction
+
+Developed under faculty guidance during the Hydroponics Training Program at **Netaji Subhas University of Technology (NSUT)**.
+
+This project uses **Linear Regression** to predict plant fresh weight and shoot height based on hydroponic cultivation parameters.
+
+**Technologies Used**
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Linear Regression
+
+---
+
+## 📖 Currently Learning
+
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Machine Learning
+- Git & GitHub
+
+---
+
+## 🌱 Interests
+
+- Artificial Intelligence
+- Machine Learning
+- Software Engineering
+- Data Science
+- Computer Vision
+
+---
+
+## 📫 Connect with Me
+
+- LinkedIn: linkedin.com/in/garvit-kumar-a4383b414
+
+---
+
+*"Every project is an opportunity to learn something new and become a better engineer."*
